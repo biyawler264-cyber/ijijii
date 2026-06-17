@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Aesthetic Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--(Local Link) -->
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <div class="container">
+        <div id="clock-box">
+            LOCAL TIME: <span id="digital-clock">00:00:00</span>
+        </div>
+
+       <header class="home-header">
+    <img src="image/azim 1.jpeg" alt="Left Photo" class="header-side-image">
+
+    <div class="header-text">
+        <h1>AZHIM'S SPACE</h1>
+        <p>Welcome to my cool personal archive for cool people.</p>
+    </div>
+
+    <img src="image/azim 2.jpeg" alt="Right Photo" class="header-side-image">
+</header>
+
+        <section>
+            <div class="hero-section">
+                <!-- Letakkan imej anda di dalam folder images/ -->
+                <img src="image/WhatsApp Image 2026-06-16 at 3.33.13 PM.jpeg" alt="ajim Profile Picture" class="profile-img">
+                <div>
+                    <h3>Hello, I am <span style="color: var(--primary-color);">Azhim</span>.</h3>
+                    <p>
+                        I am currently a student pursuing a <strong>Diploma in Information Management</strong> at <u>UiTM Campus Segamat, Johor</u>. 
+                        This website functions as a digital exhibition of my academic achievements, life updates, and career aspirations.
+                    </p>
+                    <p>
+                        <abbr title="Universiti Teknologi MARA">UiTM</abbr> has provided me with fundamental knowledge in web design, record keeping, and information literacy.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Azhim. All Rights Reserved. Prepared for IMD318 Academic Project.</p>
+    </footer>
+
+    <!-- Skrip jam digital -->
+    <script>
+        function updateClock() {
+            var now = new Date();
+            var hours = now.getHours().toString().padStart(2, '0');
+            var minutes = now.getMinutes().toString().padStart(2, '0');
+            var seconds = now.getSeconds().toString().padStart(2, '0');
+            document.getElementById('digital-clock').textContent = hours + ':' + minutes + ':' + seconds;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
